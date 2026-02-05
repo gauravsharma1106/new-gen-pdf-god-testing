@@ -1,0 +1,5 @@
+{
+  "name": "Verdant DocStudio",
+  "description": "A calm, modern, glassmorphism-styled document studio for creating, converting, and exporting PDFs directly in the browser. Features live preview, AI assistance, and privacy-focused client-side processing.",
+  "requestFramePermissions": []
+}
